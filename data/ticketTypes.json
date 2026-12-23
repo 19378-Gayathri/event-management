@@ -1,0 +1,23 @@
+[
+  {
+    "ticketTypeId": "1798016815821",
+    "eventId": "1797350164833",
+    "name": "General",
+    "price": 500,
+    "availableQuantity": 50
+  },
+  {
+    "ticketTypeId": "1798016910053",
+    "eventId": "1797350164833",
+    "name": "General",
+    "price": 500,
+    "availableQuantity": 48
+  },
+  {
+    "ticketTypeId": "1798018673923",
+    "eventId": "1797350164833",
+    "name": "General",
+    "price": 500,
+    "availableQuantity": 50
+  }
+]

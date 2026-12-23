@@ -6,5 +6,21 @@
     "eventDate": "2027-01-15",
     "capacity": 100,
     "status": "active"
+  },
+  {
+    "eventId": "1798016021373",
+    "title": "Web Development Workshop",
+    "venue": "MITS Kochi",
+    "eventDate": "2027-01-15",
+    "capacity": 100,
+    "status": "active"
+  },
+  {
+    "eventId": "1798018090759",
+    "title": "Web Development Workshop",
+    "venue": "MITS Kochi",
+    "eventDate": "2027-01-15",
+    "capacity": 100,
+    "status": "active"
   }
 ]

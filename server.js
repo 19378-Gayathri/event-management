@@ -9,10 +9,14 @@ app.use(express.json());
 // Import routes
 const eventRoutes = require('./routes/eventRoutes');
 const participantRoutes = require('./routes/participantRoutes');
+const ticketTypeRoutes = require('./routes/ticketTypeRoutes');
+const registrationRoutes = require('./routes/registrationRoutes');
 
 // Connect routes
 app.use('/api/events', eventRoutes);
 app.use('/api/participants', participantRoutes);
+app.use('/api/ticket-types', ticketTypeRoutes);
+app.use('/api/registrations', registrationRoutes);
 
 // Home route
 app.get('/', (req, res) => {

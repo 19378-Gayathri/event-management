@@ -1,0 +1,20 @@
+[
+  {
+    "registrationId": "REG1798017473209",
+    "eventId": "1797350164833",
+    "participantId": "P1798016205500",
+    "ticketTypeId": "1798016910053",
+    "quantity": 2,
+    "totalAmount": 1000,
+    "status": "cancelled"
+  },
+  {
+    "registrationId": "REG1798018893878",
+    "eventId": "1797350164833",
+    "participantId": "P1798016205500",
+    "ticketTypeId": "1798016910053",
+    "quantity": 2,
+    "totalAmount": 1000,
+    "status": "active"
+  }
+]
