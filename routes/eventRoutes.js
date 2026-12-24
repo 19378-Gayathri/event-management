@@ -91,4 +91,33 @@ router.get('/:id', (req, res) => {
     res.status(200).json(event);
 });
 
+// GET - Event availability
+router.get('/:id/availability', (req, res) => {
+    const eventData = fs.readFileSync(path.join(__dirname, '../data/events.json'), 'utf8');
+    const events = JSON.parse(eventData);
+
+    const event = events.find(e => e.eventId === req.params.id);
+
+    if (!event) {
+        return res.status(404).json({
+            message: 'Event not found'
+        });
+    }
+
+    const registrationData = fs.readFileSync(path.join(__dirname, '../data/registrations.json'), 'utf8');
+    const registrations = JSON.parse(registrationData);
+
+    // Count seats from active registrations only
+    const registeredSeats = registrations
+        .filter(r => r.eventId === event.eventId && r.status === 'active')
+        .reduce((total, r) => total + r.quantity, 0);
+
+    res.status(200).json({
+        eventId: event.eventId,
+        capacity: event.capacity,
+        registeredSeats,
+        remainingCapacity: event.capacity - registeredSeats
+    });
+});
+
 module.exports = router;

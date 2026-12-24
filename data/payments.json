@@ -1,0 +1,9 @@
+[
+  {
+    "paymentId": "PAY1798128025996",
+    "registrationId": "REG1798127693202",
+    "amount": 2000,
+    "method": "upi",
+    "status": "completed"
+  }
+]
