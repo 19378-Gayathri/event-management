@@ -19,5 +19,12 @@
     "name": "General",
     "price": 500,
     "availableQuantity": 50
+  },
+  {
+    "ticketTypeId": "1798127427307",
+    "eventId": "1798127106186",
+    "name": "General",
+    "price": 500,
+    "availableQuantity": 10
   }
 ]

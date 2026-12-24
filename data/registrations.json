@@ -16,5 +16,15 @@
     "quantity": 2,
     "totalAmount": 1000,
     "status": "active"
+  },
+  {
+    "registrationId": "REG1798127693202",
+    "eventId": "1798127106186",
+    "participantId": "P1798127565988",
+    "ticketTypeId": "1798127427307",
+    "quantity": 4,
+    "totalAmount": 2000,
+    "status": "cancelled",
+    "paymentStatus": "paid"
   }
 ]

@@ -22,5 +22,13 @@
     "eventDate": "2027-01-15",
     "capacity": 100,
     "status": "active"
+  },
+  {
+    "eventId": "1798127106186",
+    "title": "Node.js Workshop",
+    "venue": "Hall A",
+    "eventDate": "2027-01-20",
+    "capacity": 10,
+    "status": "active"
   }
 ]
