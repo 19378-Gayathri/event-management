@@ -1,6 +1,6 @@
 # Event Booking API
 
-A Node.js and Express REST API for managing events, participants, ticket types, registrations, and simulated payments. Data is stored in JSON files in `data/`.
+A Node.js and Express REST API for managing events, participants, ticket types, registrations, and simulated payments. The API stores data in JSON files inside the `data/` directory.
 
 ## Setup
 
